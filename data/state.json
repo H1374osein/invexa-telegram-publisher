@@ -1,4 +1,19 @@
 {
-  "offset": 804371546,
-  "queue": []
+  "offset": 804371551,
+  "queue": [
+    {
+      "type": "photo",
+      "file_id": "AgACAgUAAxkBAAMFax2sXrkQTBB-YljcSiwpvCIaqMQAAmkSaxtZjvBUtBM36jm1ghEBAAMCAAN3AAM9BA",
+      "caption": "1. وارد Repository شو.\n\n2. از نوار بالای GitHub روی Actions کلیک کن."
+    },
+    {
+      "type": "text",
+      "text": "1. وارد Repository شو.\n\n2. از نوار بالای GitHub روی Actions کلیک کن."
+    },
+    {
+      "type": "photo",
+      "file_id": "AgACAgUAAxkBAAMIax2s4n8NBZonvGhMDZ8feLPV5aMAAmoSaxtZjvBUIr4HtrYKxUkBAAMCAAN3AAM9BA",
+      "caption": "1. وارد Repository شو.\n\n2. از نوار بالای GitHub روی Actions کلیک کن."
+    }
+  ]
 }
